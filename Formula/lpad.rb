@@ -1,9 +1,9 @@
 class Lpad < Formula
   desc "EKD Digital Launchpad CLI"
   homepage "https://github.com/ekddigital/lpad-cli"
-  url "https://raw.githubusercontent.com/ekddigital/lpad-cli/v0.1.0/bin/lpad.js"
-  version "0.1.0"
-  sha256 "100fd765e0d89969c827e9e8779bfb86fafb108cc31dd78c5ad6d30e06d1f96a"
+  url "https://raw.githubusercontent.com/ekddigital/lpad-cli/v0.1.1/bin/lpad.js"
+  version "0.1.1"
+  sha256 "c7090e29a959ea3a5130042f2e627a56aa47262c70e23c5a47702fab14b332c1"
 
   depends_on "node"
 
