@@ -1,0 +1,11 @@
+.DS_Store
+
+# Prevent accidental commits of local secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
