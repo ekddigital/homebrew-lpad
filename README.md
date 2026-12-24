@@ -1,5 +1,7 @@
 # homebrew-lpad
 
+![Preview of homebrew-lpad](docs/preview.webp)
+
 Homebrew tap for the **EKD Digital Launchpad CLI** (`lpad`).
 
 ## Install
